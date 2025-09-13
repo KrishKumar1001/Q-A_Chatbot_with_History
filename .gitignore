@@ -1,0 +1,24 @@
+# Ignore virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+.pyc
+.pyo
+.pyd
+
+# Large/binary files
+.dll
+.lib
+.so
+.dylib
+.log
+
+# IDE/editor files
+.vscode/
+.idea/
+.swp
+

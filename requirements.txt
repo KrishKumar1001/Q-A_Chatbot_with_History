@@ -1,0 +1,11 @@
+ipykernel
+dotenv
+langchain-groq
+bs4
+langchain
+langchain-chroma
+langchain-community
+chromadb
+langchain-openai
+langchain-huggingface
+sentence-transformers
